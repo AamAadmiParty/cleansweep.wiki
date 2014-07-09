@@ -11,3 +11,5 @@ Specifically:
  * When the volunteer recruits a predetermined number of volunteers from the booth, then he can mark the task as complete, and have the ability to pick a new task.
  * As members and volunteers are added to the system, the system should aggregate these numbers at higher levels, so that progress can be tracked.
  * It should also be possible for an independent group of people to verify this progress, and mark it as verified.
+
+Also need a way to capture roles played in the support organization and tasks undertaken therein. 
