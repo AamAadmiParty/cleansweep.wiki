@@ -8,7 +8,7 @@ High Level generic requirements of cleansweep Campaign Management System:
   1. Top-down
   2. Grievance escalation
   3. Bottoms up suggestions
- 4. Opinion polls
+ 4. Opinion polls, events, tasks, forums, etc at each unit - all the way from a ward to the entire country.
 
 Other specific requirements:
  1. Integrate with membership database
