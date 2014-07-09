@@ -1,5 +1,5 @@
 High Level generic requirements of cleansweep Campaign Management System:
- 1. [Political structure](Political-Hierarchy) of State --> LS --> AS / District --> Ward / Gram --> Polling center --> Polling booth
+ 1. [Political structure](Political-Hierarchy) of State --> Zones --> LS / District --> AS --> Ward / Gram / Group --> Polling center --> Polling booth
  1. Maintenance of [volunteer list](Volunteer-mapping-to-native-booths) and mapping them to their native booths
  1. Ability for volunteers to pick [task](Task-at-Booth) – the booth to work on, and update progress of work on the booth
  1. Capture voter roll information associated with each booth - refer [Task-at-Booth](Task-at-Booth)
