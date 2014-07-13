@@ -4,8 +4,6 @@ There'll be lot of location dependent actions in cleansweep. We would like to bu
 
 Ability to find coordinates of place from its name/address. [Google Places Autocomplete API][places-api] is good enough for this. We may have to worry about the limits though.
 
-[Google Maps Javascript API][maps-api] is good enough for this.
-
 [places-api]: https://developers.google.com/places/documentation/autocomplete
 
 ## Reverse Geocoding
