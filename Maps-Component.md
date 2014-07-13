@@ -22,7 +22,7 @@ API to easily create maps with AC, ward boundaries.
 
 Even though the LC, AC and ward boundaries are available at different places, it would be difficult to show them on a Map because of the complexity involved. Also, the boundaries are usually of high resolution and take too long to load on a map. Ideally we should use high-res boundaries for reverse geocoding and low-res boundaries when displaying on a map.
 
-We need this maps component to handle all this complexity and provide an API to easily add a map with desired boundaries. A jquery plugin with a nice API would be ideal. Here is the proposed API.
+We need this maps component to handle all this complexity and provide an API to easily add a map with desired boundaries. A jquery plugin would be ideal. Here is the proposed API.
 
     $("#map").mapify({
         "location": "KA/PC27",
