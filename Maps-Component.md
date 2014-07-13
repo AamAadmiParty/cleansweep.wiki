@@ -15,6 +15,7 @@ Ability to identify, Loksabha Constituency, Assembly Constituency, Ward and Poll
 This is partly built as part of the Bangalore election campaign. It provide information about LC and AC only. This should be extended to provide granularity upto Polling Booth.
 
 http://geosearch-anandology.rhcloud.com/
+https://github.com/anandology/india-geosearch
 
 ## Embed API
 
