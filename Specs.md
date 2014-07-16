@@ -45,15 +45,15 @@ The CMS should allow people to signup for membership. The membership application
 
 1. Authenticating the person using facebook/google.
 
-![Apply for membership - screen 1](http://anandology.com/tmp/mockups/apply-for-membership-1.png)
+![Apply for membership - screen 1](http://anandology.com/tmp/mockups/apply-for-membership-1.png?2)
 
 2. Filling the membership application.
 
-![Apply for membership - screen 2](http://anandology.com/tmp/mockups/apply-for-membership-2.png)
+![Apply for membership - screen 2](http://anandology.com/tmp/mockups/apply-for-membership-2.png?2)
 
 3. Confirmation
 
-![Apply for membership - screen 3](http://anandology.com/tmp/mockups/apply-for-membership-3.png)
+![Apply for membership - screen 3](http://anandology.com/tmp/mockups/apply-for-membership-3.png?2)
 
 Once a person applies for membership, the application data sits in a database table and will later be reviewed by admins, who can activate the membership.
 
