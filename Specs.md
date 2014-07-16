@@ -1,4 +1,3 @@
-
 # Political Structure
 
 The CMS should capture the political structure of the party, including the hierarchy of places like state, zone, parliamentary constituency etc., members at each level and the leadership.
