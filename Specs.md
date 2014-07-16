@@ -2,6 +2,20 @@
 
 The CMS should capture the political structure of the party, including the hierarchy of places like state, zone, parliamentary constituency etc., members at each level and the leadership.
 
+CMS will have one webpage for every place in the political hierarchy. As of now, the required levels are:
+
+* Nation
+* Region
+* State
+* Zone
+* Loksabha Constituency
+* Assembly Constituency
+* Ward
+* Polling Center
+* Polling Booth
+
+The system should be flexible enough to add more levels if there is a need. 
+
 # Members
 
 Members can added to the system in 2 ways. 
@@ -17,7 +31,7 @@ Here is a mockup of the add-member form.
 
 ![Add member form mockup](http://anandology.com/tmp/mockups/add-member.png)
 
-If the voterID field is provided, it should be used to identify polling booth of the member and should be added as member at that polling booth. See VoterDB section below.
+If the voterID field is provided, it should be used to identify polling booth of the member and should be added as member at that polling booth. See [[VoterDB]] page for more details.
 
 The location field should use google places autocomplete and the coordinates should be used to identify the polling booth/polling center.
 
@@ -45,10 +59,34 @@ Once a person applies for membership, the application data sits in a database ta
 
 # Committees
 
-Each place can have one or more committees. Each committee is comprised of some members, each with a role. For example, there could be a Political Action Committee at every state with 'Convener', 'Co-conventer' roles. 
+Each place can have one or more committees. Each committee is comprised of some members, each with a role. For example, there could be a Political Action Committee at every state with 'Convener', 'Co-conventer' roles in every loksabha constituency. 
 
-TODO
+Typically the national level, or state level decides what all committees  should be present at each level below it and what roles each committee should have. 
+
+The CMS should provide interface to define structure of committees for levels below it and also setting committees at that level.
 
 # Permission System
 
-TODO
+To be able to do any admin operation, we need to have at least one admin. This is especially required for bootstrapping. This will be done by specifying `ADMIN_USERS` setting in the application settings. 
+
+    ADMIN_USERS = "someone@example.com,someone.else@example.com"
+
+The people specified here will have permission to everything in the system.
+
+The admin panel allows attaching a permission to each role in a committee. For example, the coordinator of Political Action Committee can have admin permission. When a permission is attached to a role, it applies only to places below the place where the committee is defined. 
+
+There could be multiple permissions like:
+
+* admin
+* add-member
+* delete-member
+* approve-membership
+* add-new-committees
+* edit-committees
+* etc.
+
+
+# Audit Trials
+
+The CMS should maintain audit trails of everything that is changing in the system.
+
