@@ -1,7 +1,7 @@
 There are 3 key features that I think will be good to have for milestone #1:
-	1. Volunteer registration
-	2. Booth Task and Progress
-	3. Opinion Poll
+ 1. Volunteer registration
+ 2. Booth Task and Progress
+ 3. Opinion Poll
 Have detailed each of these below. 
 
 **1. Volunteer registration - Ability for any person to self register, OR for an IT admin / volunteer of a higher level unit to register a volunteer at a lower level unit.**
