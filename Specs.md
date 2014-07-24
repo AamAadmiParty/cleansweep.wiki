@@ -69,24 +69,28 @@ The CMS should provide interface to define structure of committees for levels be
 
 # Permission System
 
-To be able to do any admin operation, we need to have at least one admin. This is especially required for bootstrapping. This will be done by specifying `ADMIN_USERS` setting in the application settings. 
+For now, We'll only have 2 permissions: read and write. Every permission is tied to a place and that applies to all places in its subtree. If a person has read permission on a district, he'll be able to see all information available at all assembly constituencies, all polling booths below it. Similarly, if a person has write permission at an assembly constituency, he'll be able to perform any actions that modifies something anywhere below that place.
+
+Permission are defined by the committee roles. For example, here is a committee and roles.
+
+**Mission Vistaar Interim State Committee**
+* Convenor              (read,write)
+* Jt. Convenor          (read,write)
+* Secretary             (read,write)
+* Treasurer             (read,write)
+* Political Activist*    (read)
+* Organization Builder*  (read)
+* Support Team Manager*  (read)
+
+<em><code>*</code> indicates that there could be multiple people with that role.</em>
+
+To be able to do any write operation for the first time, we need to have at least one user with write permission. This is especially required for bootstrapping. This will be done by specifying `ADMIN_USERS` setting in the application settings. 
 
     ADMIN_USERS = "someone@example.com,someone.else@example.com"
 
-The people specified here will have permission to everything in the system.
+The people specified here will write permission at all places (or the top-level).
 
-The admin panel allows attaching a permission to each role in a committee. For example, the coordinator of Political Action Committee can have admin permission. When a permission is attached to a role, it applies only to places below the place where the committee is defined. 
-
-There could be multiple permissions like:
-
-* admin
-* add-member
-* delete-member
-* approve-membership
-* add-new-committees
-* edit-committees
-* etc.
-
+We may come up with a fine-grained permission system later, but this will be good enough for now.
 
 # Audit Trials
 
