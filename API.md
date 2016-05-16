@@ -39,3 +39,21 @@ End Point: /api/<place-key>/volunteers/add
 
 The above one will add `"Lal Gore"` as a new volunteer to `KA/AC158/PB0203`.
 
+On success, the response will look like the following:
+
+    {
+        "status": "ok",
+        "message": "Added new volunteer successfully",
+        "volunteer": {
+            "name": "Lal Gore", 
+            "email": "lalgore@example.com",
+            "phone": "9876500010"
+        }
+    }
+
+On error:
+
+    {
+        "status": "failed", 
+        "errors": [...]
+    }
