@@ -16,3 +16,8 @@ Setting up a new instance requires taking care of lot of things. We usually setu
 5. We need to configure the SMTP settings for sending emails. It is suggested to use Amazon SES for this.
 
 Once all these are ready, we need to set it on a server and configure the webserver to host the new domain.
+
+After the website is ready, we need to do some more things to make the website usable.
+
+1. Setup permission groups
+2. Setup committee structures
