@@ -30,7 +30,7 @@ Provides information about the logged in user.
 
 ### Add Volunteer
 
-End Point: /api/<place-key>/volunteers/add
+End Point: `/api/<place-key>/volunteers/add`
 
     $ curl -u someone@example.com:secretauthtoken \
         -X POST -H 'Content-Type: application/json' \
